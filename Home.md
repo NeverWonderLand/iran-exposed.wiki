@@ -18,6 +18,10 @@ Dump readable text from binaries but only print the part you are looking for. Re
 strings -n 10 $binary | grep "/api/v1/"
 ```
 
+Find all ELF binaries within a directory.
+```
+find /path/to/directory -type f -exec file {} \; | grep ELF
+```
 
 > More to come, obviously.
 
